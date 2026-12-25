@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>WinExe</OutputType>
+  <ApplicationIcon>../LumaDesk.ico</ApplicationIcon>
+  <AssemblyName>LumaDesk</AssemblyName>
+  <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  <UseWPF>true</UseWPF><UseWindowsForms>true</UseWindowsForms>
+  <ApplicationManifest>../app.manifest</ApplicationManifest>
+ </PropertyGroup>
+ <ItemGroup>
+  <ProjectReference Include="../Host/Host.csproj" ReferenceOutputAssembly="false" Private="false" />
+  <ProjectReference Include="../Core/Core.csproj" />
+  <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+  <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4402.50" />
+  <Content Include="../View/**/*" Link="View/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+ </ItemGroup>
+ <Target Name="CopyHost" AfterTargets="Build">
+  <ItemGroup><HostFiles Include="../Host/bin/$(Configuration)/$(TargetFramework)/$(RuntimeIdentifier)/LumaDesk.Host.*" /></ItemGroup>
+  <Copy SourceFiles="@(HostFiles)" DestinationFolder="$(TargetDir)" SkipUnchangedFiles="true" />
+ </Target>
+</Project>

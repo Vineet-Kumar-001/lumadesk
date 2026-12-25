@@ -1,0 +1,10 @@
+#studio{display:grid;grid-template-columns:minmax(135px,19%) 1fr minmax(178px,24%);gap:14px;font-size:13px}
+#studio>div{min-width:0}
+.tools{padding:12px;border-radius:13px;background:var(--panel);display:flex;flex-direction:column;gap:9px;height:calc(100vh - 165px);overflow:auto;scrollbar-width:thin}
+.tools h3{margin-top:7px}
+.tools button{overflow:hidden;text-overflow:ellipsis;flex-shrink:0;display:block;white-space:nowrap}
+.tools input,.tools select{max-width:57%}
+#studio button,#studio input,#studio select{padding:6px 8px}
+#studio .row{gap:5px}
+.work{display:grid;place-items:center;background:#050509;border-radius:12px;overflow:hidden;min-height:200px}
+#canvas{width:100%;cursor:move;touch-action:none}

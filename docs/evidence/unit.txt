@@ -1,0 +1,30 @@
+PASS New database
+PASS Managed import
+PASS Duplicate detection
+PASS Extension validation
+PASS Aspect ratio
+PASS SQLite persistence
+PASS Assignment persistence
+PASS Web bundle filtering
+PASS Playlist duration
+PASS Sequential stop
+PASS Shuffle without replacement
+PASS Overnight schedule
+PASS Solar time
+PASS Invalid IPC verb
+PASS IPC framing
+PASS Profile upgrade preserves speed
+PASS One-time settings migration
+PASS Battery preference
+PASS Separate saver and battery limits
+PASS Suspend and resume
+PASS Effects first
+PASS High GPU pressure
+PASS Recovery hysteresis
+PASS Low memory
+PASS Native video retains Ultra under memory pressure
+PASS Native Ultra respects battery saver
+PASS Monitor overrides
+PASS Disable adaptation
+PASS Telemetry round trip without invented FPS
+29 tests passed.

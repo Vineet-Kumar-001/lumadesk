@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>WinExe</OutputType>
+  <AssemblyName>LumaDesk-Setup</AssemblyName>
+  <ApplicationIcon>../LumaDesk.ico</ApplicationIcon>
+ </PropertyGroup>
+ <ItemGroup Condition="'$(Payload)'!=''">
+  <EmbeddedResource Include="$(Payload)" LogicalName="LumaDesk.zip"/>
+ </ItemGroup>
+</Project>

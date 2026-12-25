@@ -1,0 +1,39 @@
+3939 ["object","object","function","object",null]
+3941 "LumaDesk\nHome\nMy Wallpapers\nExplore Local Library\nPlaylists\nWallpaper Studio\nMonitor Manager\nSettings\nIdle\nWebView2\n0% CPU · 241 MB\nShared · 1852 MB\nDedicated · 0 MB\nHome\nAll displays\nSpan displays\nDisplay 1\nCreate\nImport\nLibrary preview\nAlpine afterglow\n\nImage · Nature\n\nApply wallpaper\nEffects\nRecently imported\nView all →\nAlpine afterglow\nImage\nBoreal drift\nImage\nCopper dunes\nImage\nLilac moon\nImage"
+4277 Displays [{"id":"\\\\?\\DISPLAY#SDC41B1#3\u00262016b964\u00261\u0026UID0#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}","name":"Generic PnP Monitor","bounds":{"x":0,"y":0,"width":2880,"height":1620},"hz":120,"dpi":192,"primary":true,"orientation":"Landscape"}]
+4278 System GPU {"busy":4.1,"dedicatedMb":0,"sharedMb":2039}
+4326 [["Home",3],["My Wallpapers",2],["Explore Local Library",2],["Playlists",2],["Wallpaper Studio",2],["Monitor Manager",2],["Settings",6]]
+4377 "saved"
+4781 Studio ["caee47cb578d4f859c7c77ff98e6bf08",2,null]
+4811 Manager closed
+4828 Studio database round trip passed
+5662 Studio host {"\\\\?\\DISPLAY#SDC41B1#3\u00262016b964\u00261\u0026UID0#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}":{"status":"Attached","fps":null,"ready":true,"error":null,"window":5507850,"time":0,"itemId":"caee47cb578d4f859c7c77ff98e6bf08"}}
+12694 Grayscale render 19 sampled levels
+12719 Requested Marker
+15171 {"status":"Attached","fps":null,"ready":true,"error":null,"window":8391630,"time":0,"itemId":"f0ba4714bdf04c619e99f1c8c3545263"}
+15180 Image frame 2880x1620 center Color [A=255, R=22, G=173, B=147] sampled colors 1
+15320 Desktop marker pixels 0/3526, hit test , uncovered icon view 0
+16050 DWM Progman marker count 2635/3600
+16052 Shell hit tests to SysListView32 90/90, taskbar visible True
+17104 Recovered after host crash
+17161 Requested Triangle
+20234 {"status":"Attached","fps":22.5,"ready":true,"error":null,"window":7211462,"time":0,"itemId":"9e40445512604792b82d3fa9e93cacc6"}
+20264 Model frame 2880x1620 center Color [A=255, R=115, G=107, B=98] sampled colors 22
+20283 Requested Sample
+22731 {"status":"Attached","fps":12.2,"ready":true,"error":null,"window":7211462,"time":0,"itemId":"8ea5728c7f394392b4e2ea9223ab6dcc"}
+22773 Animation frame 2880x1620 center Color [A=255, R=112, G=112, B=141] sampled colors 222
+22823 Requested Sample
+25256 {"status":"Attached","fps":11.7,"ready":true,"error":null,"window":7211462,"time":0,"itemId":"99526b60f48b42d4979ec2baafc3a55d"}
+25304 Animation frame 2880x1620 center Color [A=255, R=116, G=116, B=125] sampled colors 425
+25365 Requested Video
+28430 {"status":"Attached","fps":22.4,"ready":true,"error":null,"window":7211462,"time":1.465,"itemId":"6f9715ef0361405b9591e7660a6a2644"}
+28469 Video frame 2880x1620 center Color [A=255, R=90, G=90, B=132] sampled colors 113
+30498 Pause 2.2713 -> 2.2713
+32980 Resumed {"status":"Attached","fps":24.4,"ready":true,"error":null,"window":7211462,"time":3.8911,"itemId":"6f9715ef0361405b9591e7660a6a2644"}
+33034 Requested Web
+35296 {"status":"Attached","fps":null,"ready":true,"error":null,"window":8522570,"time":null,"itemId":"87a77de0407047919cac3dff174e94d0"}
+35305 Web frame 2880x1620 center Color [A=255, R=22, G=173, B=147] sampled colors 1
+40896 Timed playlist switched
+41724 Clock rule switched
+41730 Scheduled assignment restored from SQLite
+41730 Finished

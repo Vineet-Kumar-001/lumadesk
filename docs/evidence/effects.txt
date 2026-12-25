@@ -1,0 +1,1 @@
+Adaptive transform reduction, recovery, speed-aware limits and opt-out passed

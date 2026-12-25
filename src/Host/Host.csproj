@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>WinExe</OutputType>
+  <ApplicationIcon>../LumaDesk.ico</ApplicationIcon>
+  <AssemblyName>LumaDesk.Host</AssemblyName>
+  <UseWPF>true</UseWPF><StartupObject>LumaDesk.Player</StartupObject>
+  <UseWindowsForms>true</UseWindowsForms>
+  <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+ </PropertyGroup>
+ <ItemGroup>
+  <ProjectReference Include="../Core/Core.csproj" />
+  <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4402.50" />
+  <Content Include="../View/Player/**/*" Link="View/Player/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+ </ItemGroup>
+</Project>

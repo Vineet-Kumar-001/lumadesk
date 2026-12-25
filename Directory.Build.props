@@ -1,0 +1,10 @@
+<Project>
+ <PropertyGroup>
+  <TargetFramework>net10.0-windows</TargetFramework>
+  <ImplicitUsings>enable</ImplicitUsings>
+  <Nullable>enable</Nullable>
+  <RuntimeIdentifier Condition="'$(RuntimeIdentifier)'==''">win-arm64</RuntimeIdentifier>
+  <RootNamespace>LumaDesk</RootNamespace>
+  <Version>0.2.1</Version>
+ </PropertyGroup>
+</Project>
